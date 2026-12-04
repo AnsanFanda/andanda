@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:57:41.405326+00:00",
+ "updated": "2026-12-04T17:59:13.800004+00:00",
  "tabs": {
   "要人発言": [
    {
@@ -155,6 +155,16 @@
   ],
   "Bloomberg": [
    {
+    "title": "World Economic Forum Offers ECB’s Lagarde Role of Chair",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair",
+    "date": "2026-12-04T17:49:09+00:00"
+   },
+   {
+    "title": "Lamborghini CEO: Why We’re Staying in Italy",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-04/lamborghini-ceo-why-we-re-staying-in-italy-video",
+    "date": "2026-12-04T17:46:24+00:00"
+   },
+   {
     "title": "CoreWeave Shows Markets Open for Chip Debt Deals, If Not Itself",
     "link": "https://www.bloomberg.com/news/articles/2026-12-04/coreweave-shows-markets-open-for-chip-debt-deals-if-not-itself",
     "date": "2026-12-04T16:34:01+00:00"
@@ -170,7 +180,7 @@
     "date": "2026-12-04T16:20:05+00:00"
    },
    {
-    "title": "Nvidia Slides After OpenAI Fears, Slow 10-Q Weigh on Investors",
+    "title": "Nvidia Slides After OpenAI Fears, Slow 10-Q Add to Anxiety",
     "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
     "date": "2026-12-04T16:10:06+00:00"
    },
@@ -190,19 +200,9 @@
     "date": "2026-12-04T15:32:16+00:00"
    },
    {
-    "title": "BlackRock's Rieder Says AI Debt Boom Creating Investor 'Nirvana'",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/blackrock-s-rieder-debt-boom-creating-investor-nirvana-video",
-    "date": "2026-12-04T15:19:48+00:00"
-   },
-   {
-    "title": "Jobs Report Puts Hold on Fed Rate Hikes, BlackRock's Rieder Says",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-report-puts-hold-on-fed-hikes-blackrock-s-rieder-video",
-    "date": "2026-12-04T14:56:23+00:00"
-   },
-   {
-    "title": "Jobs Report Is All About Productivity, BlackRock's Rieder Says",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-report-is-all-about-productivity-rick-rieder-says-video",
-    "date": "2026-12-04T14:46:21+00:00"
+    "title": "Icahn Bondholders Tap Advisers to Huddle Amid Debt Collapse",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-04/icahn-bondholders-tap-davis-polk-to-organize-amid-debt-collapse",
+    "date": "2026-12-04T14:07:21+00:00"
    },
    {
     "title": "SEC Accuses Billionaire Kazakh Brokerage CEO, Firm of Fraud",
@@ -210,24 +210,19 @@
     "date": "2026-12-04T14:07:06+00:00"
    },
    {
+    "title": "Short Covering Makes Traders Wonder If Rebound Is Doomed to Fail",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-04/short-covering-makes-traders-wonder-if-rebound-is-doomed-to-fail",
+    "date": "2026-12-04T13:40:11+00:00"
+   },
+   {
     "title": "Treasuries Rally as Traders Pare Fed-Hike Bets on Weak Jobs Data",
     "link": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets",
     "date": "2026-12-04T13:40:04+00:00"
    },
    {
-    "title": "HPS Gave Fintech ION Extensions on Over $2 Billion of Loans",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/hps-gave-fintech-firm-ion-extensions-on-over-2-billion-of-loans",
-    "date": "2026-12-04T13:15:27+00:00"
-   },
-   {
-    "title": "US Stocks Extend Tech-Driven Slide as Payrolls Estimates Miss",
+    "title": "US Stocks Fall on Tech-Driven Slide as Nvidia Shares Tumble",
     "link": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
     "date": "2026-12-04T12:26:06+00:00"
-   },
-   {
-    "title": "Heavy Rains Hurt Arabica Prospects in Brazil’s Coffee Heartland",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/heavy-rains-hurt-arabica-prospects-in-brazil-s-coffee-heartland",
-    "date": "2026-12-04T11:00:00+00:00"
    },
    {
     "title": "FTSE 100 Hits Record as Defensive Market Extends Outperformance",
@@ -240,9 +235,14 @@
     "date": "2026-12-04T00:36:44+00:00"
    },
    {
-    "title": "Gold Trims Losses as Yields Fall After Surprise Drop in US Jobs",
+    "title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
     "link": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
     "date": "2026-12-03T23:49:51+00:00"
+   },
+   {
+    "title": "Latest Oil Market News and Analysis for Dec. 4",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
+    "date": "2026-12-03T23:02:34+00:00"
    },
    {
     "title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
@@ -267,59 +267,19 @@
     "date": "2026-12-04T15:56:39+00:00"
    },
    {
-    "title": "SZUKF.PQ - | Stock Price & Latest News - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeV8xb18xYmhjR2x3eGNONUtLVXlCRDZTM3FPbDdBVlpYWlRKQTJXRGtZVGQzZ2NnS2NpVTk2SXBPSVdlNWNObm16RzFOZE1sdGRXRm5HZVRCZTNELWM4bnB6djc4YmlSZXhmNkJ1emhKeVROMjZyYVdZTEVDOC1Vb2l1NTB0eGVVbmc?oc=5",
-    "date": "2026-12-04T14:57:04+00:00"
-   },
-   {
-    "title": "7590.J3 - | Stock Price & Latest News - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVE5UdkdpNVEybzZVTDdESXBCVEZsN193dnoxc0VuMHdkd1ZPRUQzbjIxamVzX2d3eDJQOUkwMnhmSkVwWkhkTk5SalJVMjZlTS1VbU96Rnp5TnNNT0ZHTkxIN2JEZktTUm5TQjdQeVRnUDFxaVJwNVcwYVAwQ29MaXlJaGxoTmM?oc=5",
-    "date": "2026-12-04T14:47:07+00:00"
-   },
-   {
-    "title": "0105.BE%5EA12 - | Stock Price & Latest News - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObkRaY0stQjAyS3JTN1RSbW1ENTgyQjFQTUVtVjRQNV95QmRyQWJ2WWZoZE9jc2NCZTRIel90RzNBc21vUXJqdC1Ld3pmRUJlQS0tajdjVVJPMjlXQ2VFMWJjTk9LbFNyUnZXeEtMZUNSYWpXWm5KRkRETHZfNGFmcHlhcUlYODFYSjlv?oc=5",
-    "date": "2026-12-04T14:42:57+00:00"
-   },
-   {
-    "title": "BLA_f.BK - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRUV9PbXBMSjZxV2RMU1JndEcxWTJCc215bWx6RUp4bE1WNXhmOFRmb2YzbFFVeHdid19Fck11eVJUelJNbEV2SU5vZ3FKV21vLVdFamVmMHlBNmNoY2l6dnB1cFRidmJfYzNhTjNMVFRERVhf?oc=5",
-    "date": "2026-12-04T14:38:53+00:00"
-   },
-   {
     "title": "トランプ氏、フアン氏のＣＥＯ退任望まず 公聴会での追及は容認 - Reuters",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN2R5bmpLYU84akE3bUlDODlNNzVDeC1mZU5CZEZyOVJjUmNKLUFkOUpDSmtBY1FiZVFHdTRhSm5VNEVSZG9fSzlucC1PREdSU0M2X1U1QnlnT2htOEFGWWE2dGdBdnlEWmN1Qjd5ZU1ibThUQlhuNzVlRTlHQ0NSUThRN29Fdw?oc=5",
     "date": "2026-12-04T14:30:59+00:00"
    },
    {
-    "title": "QH9.D - | Stock Price & Latest News - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR1dIZi10VWpvNUpxbHFMUy10cHNBaWVTSHRoTzlWdkJhaXVKczltUzNKaW1OR0JuSFBvYl9qQklqaWtiZmJjTW50V0hiT25BVmFCUktBYTZ4NFRCdVNtUndRM3V1aVJrQTZRcmc1R2VQejB6YWpqaVlyWTI5NklaVi1TTQ?oc=5",
-    "date": "2026-12-04T12:35:15+00:00"
-   },
-   {
-    "title": "イラン系ハッカー、米拘置所に爆破予告 収容者のデータ窃取 - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83YldaVWV6Vlg3b3NEeDdkTjFYWFc2amF1ZzFqX0JzRE9IYW9Od1p3WXpMVzVSeHhjOEx4Z2hYZjVYUEZNQVBod1FxMlBTYzVpTmdJNHpsc19HaGRZYktMc0l0Ylp1YmIzM0U3amh4cTFMeVFZaTBWaGVGRTB1N00?oc=5",
-    "date": "2026-12-04T11:47:45+00:00"
-   },
-   {
-    "title": "NSHKF.PK - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdU83TFN0eV9HcVpQVWNEc1M3U1pSYVVsbXNwamwtSDlaVVJYVVM5Szh5R0FHRGJnTmVaSV9pUjBxWmxuR3VxRVlzRm5lTllDN05PR0I2QmxUTXA0QU1HbGE1NGsxZ3FydXZOYTROZEdlek9SNDlzREVZQUxPalFQbmxsNU1XTTdXcllwUVFn?oc=5",
-    "date": "2026-12-04T11:24:28+00:00"
-   },
-   {
     "title": "中国ＡＩ2社、香港上場計画を停止 上海トップ失脚受け＝関係筋 - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUlpRRy1WY01zVVF4THRXb3h3c3Zza2NDT0NVd3dVMjZsWkRaX2VkcEpoUFlSLXVrcTdpZzI4aHA1eW5yYXBneWctN3I3bDg4RDM0Z25ObVpmYVBRd3pmQ2hvWnl1UHlHaTVjbTBrUHg5eFYtMDRlV2x3eERxbmR6S0txTXAzY2FXdFcw?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTlEzalJUMTgzQ2wxS1dNVVRwUXpnekwxUFJSY0ozclZiNFkwRnNzSXpGVVJ6blc2WEJYb3lfVE4xbE5odTVvMXJIRHB5bXZhWEM1bnUxZWI5a0VrZkJWRi01SzFfUlZORVlmd21QdHZVUUd1OGxkQnplWE5JeXRjVDViUQ?oc=5",
     "date": "2026-12-04T11:15:59+00:00"
    },
    {
     "title": "ビットコイン下落続く、ＡＩの暗号解読を懸念 「耐量子」資産に買い - Reuters",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSGZqWV95V3ltZjlPdkp3dUtZQU54ZXRxRy1aTFdidEhzSWdMZWl3bGhweG1qRGVzZnNscjlNMmc0RW54d3pXN1dVd2FiR2lYSnVMLXRuTDBtYXdDcjEyY1l1U082clBhYy1uQkxBdGFrdmhyN1FzUk9Fci03R3E5OUl2UWZlLUV2RE1oY0xhQUJ3Zw?oc=5",
     "date": "2026-12-04T10:36:17+00:00"
-   },
-   {
-    "title": "254A.JAX - | Stock Price & Latest News - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSTdwOWVMSEJET3lEXzJ2LXItU2l6dkl0WFZ6azBqUkVPeEdNQTcwMk1FVVdldi11dGRVU210WlZJSnByMDNybC1fQ2NPOVdHT3kzVDNVTkdBRzFGcEVfWno1S0M0blhxZklOWGNjZWRUcTZTQ1VUTXc5SGxnUkRnM3FDbGJwLTBD?oc=5",
-    "date": "2026-12-04T10:17:01+00:00"
    },
    {
     "title": "楽天証券、情報漏れで被害補償検討 「調査チーム」に外部専門家 - Reuters",
@@ -337,24 +297,9 @@
     "date": "2026-12-04T09:24:28+00:00"
    },
    {
-    "title": "TIINau.M3 - | Stock Price & Latest News - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdUpwNTBfcFU2X1hGOFlIX2t2VXYtQ1kteFk2Nm5qSC1UYVVXcEptTlpOVDN3X2RiaTRBVmlPSUxTSElwUk01dHc3UjFxU1pSeXRJVmpyRHY3TUR3MWFwTU5Qa1k0RUlzUGUtZS1Tek1Ob2NoMmdYUDhLS2lRZEExRlBYa1NvRmFo?oc=5",
-    "date": "2026-12-04T09:02:04+00:00"
-   },
-   {
     "title": "焦点：捕虜生活1000日、帰還したウクライナ兵の戻らない日常 家族にも戦争の傷 - Reuters",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa09iRkVWT2xaZFJlOXhxeGMxRlVvdVNldnNTMWNGQVRKMW12RnNnTkxYclJIejNtT0dreTN3NEFDbEI0cnFfWXROWjJodlBkX1B0NDVzQklrTkM5YzF1NDYzY3VEVkpoQ0xnaG5wOElxZk00a3k2b3hCal8yYUl0ZjExcUVVdw?oc=5",
     "date": "2026-12-04T08:54:50+00:00"
-   },
-   {
-    "title": "3310stat.TWO - | Stock Price & Latest News - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdUdmR1hJMkFXQU0yNWNnUzZ0czJMaXNGVko0U1VwbUJBYk5Mc004Z1NfZkFvdHRMN1JlVHJORFRmcGVpSzNualp3SWxoSDh5cXctN1RPOXBfU0Q5a0JPMDk5eFEwZHpBM2hkdFJic3puUGNNVENkTHFycG9JRVc5Z043RQ?oc=5",
-    "date": "2026-12-04T08:52:29+00:00"
-   },
-   {
-    "title": "ALCLau.NS - | Stock Price & Latest News - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcVNpMkZSQTd0TUtIYjNjcWtiTG1MMENObG96SzhwOWMxTEVvNnJMZUhJTFRqUGNTdzNLQ1RhRnd3Zi1GLU1sMjYyZFBrTVlKTWloamszVFVBZEljMk9YcFI0ODJWVVhOLS0xd1R3NFQ4c000YnkyWTZ3MDd4dnVPbWZpcVg5MURocUE?oc=5",
-    "date": "2026-12-04T08:44:07+00:00"
    },
    {
     "title": "アングル：米株「23／5」開始、悩みの種とビジネスチャンス 終日取引は目前か - Reuters",
@@ -382,9 +327,44 @@
     "date": "2026-12-04T07:17:26+00:00"
    },
    {
+    "title": "日経平均は7日ぶり反落、6万円割れ ＡＩ・半導体株安が重し - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSmdJMVA3Nk9ISmprZk9jd3kxWEh6LU5qTTVuY1hZb1dzTFNsRnUtZlVWRDdnTEFOdFp6OEJBSV90Ti1WUWpGc25WWEcyNFI1R2F6TjNMUVM4NVdkMUZRSWdWOWo5SV9SbVR1N3pGZlRqRlhQM01LRXNaaXJ0R0VBOFFGUGJTdw?oc=5",
+    "date": "2026-12-04T07:14:16+00:00"
+   },
+   {
+    "title": "PSCf.HN - | Stock Price & Latest News - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVmxZZWx6N1hYSWg0RzBuaWRnV1V3Wml4NlIySXdONkFTZ05RSGdzb0phcFpfeHlFek5DRVRzS2drNmg1ZUc2TW5OQjZ1VFprUTQ1SGkyTGVXQUpvRXJPVmNoeGozSHpFRGJqakZQTHBIUXp1dG1Pc2ZZbThKY2N5WnJlSVhab1YwMWhWNg?oc=5",
+    "date": "2026-12-04T07:11:36+00:00"
+   },
+   {
+    "title": "DQEN.M3 - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zZmJ4SXdfeTdZaEpILXQyUzh5MkZrVFg2QzNZYmlnS195LW5CN1E3dEotLUFfM2pnWFRDRWZHcFlnQTdiZklFVVR6cnNLZTV5Y1g5N2R1MnRib1JPZG14eWtlc2tucHBpck5BbzBtTHVjMkU3MmxJTFBEdw?oc=5",
+    "date": "2026-12-04T07:01:42+00:00"
+   },
+   {
     "title": "資生堂、中国・上海工場の生産を年内で終了 約30億円の一時費用 - Reuters",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uNGg4UlVQR19yd3UtU1RHRFBPOXhOZ01ZMXZ3cS0wRGM4eFdNTXRuMlE5MThNS05vejZDZG42WHRDbGlZdlplSGM4V09GdzhHNjAwanVHanNBeWljNkR4a3lLQ1RkRl9kQm9PTDYyNEVsdlV0NjkzUmdzeTRrM3M?oc=5",
     "date": "2026-12-04T06:53:20+00:00"
+   },
+   {
+    "title": "PROCol.NS - | Stock Price & Latest News - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHBpczdBc0pRelhjSTRDNktkVlZfTnNKREtUdXd1cnlxZGl5XzQwUlU0QkpjOTh3X1c1Q1luaDJ4bjBwOTdzZWEzdkR6cEc3YldadElCYUZaMkpSdmJkMUE1TWptTEtpUFJqaVpQallmTXVNRHVSTC1YaTNpOUdXRndvZGtyZElrXzdxS3Zqbw?oc=5",
+    "date": "2026-12-04T06:46:22+00:00"
+   },
+   {
+    "title": "MHH.DY - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84Y05WTTZFVkVVWi1ST3lDbElIWng2S1I3VzZMRE0zRGE5UkgyV2JoRi1tZGdTenZMalNfTTh5QndBYm51YzM3Skl4akdyN19hMXY0RVBuZmdIRkdEdTkwRFVyZzZvVmFlQXY0cFNvMkl6MFVvNTdIdGdnOA?oc=5",
+    "date": "2026-12-04T06:40:26+00:00"
+   },
+   {
+    "title": "4680.J3 - | Stock Price & Latest News - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXdGSGh6eDJvb1NQUy1NcmtOcUFWeXNobVFfSVJQd1pKNUhoNk4za3J3bUZWYWdqZTZ0eEwxZzI1aXBpRi05WDJHa0xOV0h5UWxEcVprR3BCeXp5UDE2ellISFc2TzU3Rl8ya1JnQnJWZlhLVW5ndVFlSmhDOFZWNVVLaURiblk?oc=5",
+    "date": "2026-12-04T06:36:54+00:00"
+   },
+   {
+    "title": "4041.J1 - | Stock Price & Latest News - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT3dremZiMFBmTGFiWTEyakJUVm04cTlpRjBOZ0dGWlFXVmIyYmk0Y3VFOXBaXy1YNURmMXNQMWFjc1QyeDBXY3d0VEJlUEsxTzl4MmRNQllxUGQxQjZzV05RUjJCQS1Bb25TcUhlRmpnOFNvT1hLa2tYVWdhQnBVR1NabVVUZ2Vld1dvVQ?oc=5",
+    "date": "2026-12-04T06:33:27+00:00"
    },
    {
     "title": "ドル高続くか、ＦＯＭＣが山場 米物価指標も＝来週の外為市場 - Reuters",
@@ -397,27 +377,42 @@
     "date": "2026-12-04T05:54:22+00:00"
    },
    {
-    "title": "ロシアでガソリン不足再燃、ウクライナによる製油所攻撃再開で - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbHA3V0cxNDhIbm5SSWpqelp3WXQ0b0dRVXNUZldINXpGVzh0UGFreVcxYm5HTndPblVfeTJzN1IwVVdHSlNkSDZKdzFka2hCcEZJNURPNXRSd3RCRUdSel9zcTNURk9WV1FLTE9fcnBTajg5N0sxMFVjelBxY2l1YTRlcTZLZw?oc=5",
-    "date": "2026-12-04T05:44:09+00:00"
+    "title": "KDHol.BK - | Stock Price & Latest News - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWEhFbUl3SXk2VGt6VFVGSTBIOXlvYVBPaTNFdzBGVmxuVTlwZEhQZXlFTXpDdkNhWXRoSEV0MFBuM1czTVNBSGtiMXdHeGJvdjF2OF96R3h3QzVUejNPcU5rM0pyUE9UZ2ZNamYtY1VRUGdjbzQ5N1hPd3diODc3S25OQ051RC1m?oc=5",
+    "date": "2026-12-04T05:26:15+00:00"
    },
    {
-    "title": "メタプラが資本配分方針変更、ビットコイン保有の達成時期撤回 - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVzJPdV9qdDF1ZU8tVEZiR2VETkY5cUEySk5WTGFscEhCcVZrSk9CYzJYekNjQmRvWDBWR1dqdjRHTEZRVjBjdGx6T21QTkVzNFFtcWFzaHkwN3ZHYk9aTDhtMFBfZWdLMFFwU013R0lyTnpXWVFjSFBpSmtCbzBnbFNZMGNpWkpjOEMwd2Q2Q29kZw?oc=5",
-    "date": "2026-12-04T05:11:00+00:00"
+    "title": "6741.ODX - | Stock Price & Latest News - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTlpSRFVDUk9NMHVteUhkUWQ1QlJCcW1jSGc3amtiMEoxVUNiT0tFUnJ1aDB2dFhsZGROVnc0VWRsbGVuR2pySkxtdXlyUmdoTVR2TUQ1dVRqMmhUaWFsMkJvWVdHcFlkSWEyQ211eGluSndFQy1lZW1ydDNDNlBjS1RCU3EtcUtPMGJfWThaU2JfQkt3?oc=5",
+    "date": "2026-12-04T05:17:42+00:00"
+   },
+   {
+    "title": "AMS.DY - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByaUdwSUJuMGYtWndpc0ZUel9lRGlMSEgwTVFJaFAzNXJFMC00SmljTVZ2dTJvdE5hNU5lbTZhal8xQy13V2liRnEyT3pBOVpWME1jdkxaTHFBa2tvbThHbkRYVUpEV2ZfTldidXh2VndBb3BtUmd6ZS1tQW9Ydw?oc=5",
+    "date": "2026-12-04T05:16:50+00:00"
+   },
+   {
+    "title": "3958.JNX - | Stock Price & Latest News - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUHRCcmg1ZnJ6V0Q1dFlEMnVlZmE0S3pINkZvSFEzbS1EdHlZNzllNm5LQjE2azZzUkhmTWt6QmhwOVd3TUg3czJ6c3Z2UGRFUUJLOHk3c2hpWHNmbVkyWEZ2eVlmMkoxcWtqa1NQMVFFS0wyYnlYdXBIS0E0UWVZTzhRSHZMMFFY?oc=5",
+    "date": "2026-12-04T05:16:18+00:00"
+   },
+   {
+    "title": "AMAT.DE - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMm5KRHA0Q0ZOWVVIbWotUjMtSV9VUGhkOTZlbGlVNUNTdFVlTmVfYlR0eVdPM0htT1BoWnlDQ0E5b29nblF5bUJmMWRhV1k2b291RlZwTnpzNFB2QkZHa05PZ3V3NWdUcU5lM3NIZFF5Zkp3ZlJqWktNYVRMNmR3TkFZeUFIUzI1OFFr?oc=5",
+    "date": "2026-12-04T05:16:12+00:00"
+   },
+   {
+    "title": "3766.JNU - | Stock Price & Latest News - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWmllVk0wZFR0RVJCc055cmVRMEhVSUFQd0dfdTFHbkpBS3ZqQUhXMEtubXZUdUpLdU5ndDFQNjUyQnJKWXE5ci1URVNNQktrNmRRdTF6a1FqNTRsU01sXzF2VlJKS3ktSEFIU1hTZHhXTld6eWFwYjBpUGJScHBZR00zdnQ?oc=5",
+    "date": "2026-12-04T05:13:59+00:00"
    }
   ],
   "WSJ": [],
   "日経": [
    {
-    "title": "NYダウは一進一退 ディフェンシブに買い エヌビディアは大幅安 - 日本経済新聞",
+    "title": "NYダウは一進一退、ディフェンシブに買い NVIDIA株は大幅安 - 日本経済新聞",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xejd3M1huV2hxTi0wcHRRcVhVWVZKMEg0aWtUeWpITmkxR0NHa1RyaGRpNDR3blFxdzlEa1NRdDV2TEx1NURxSy14U3RKTll5enJTN20tc3hLTDJjRXJMVnQweGpMaVFLaWlDag?oc=5",
     "date": "2026-12-04T15:29:27+00:00"
-   },
-   {
-    "title": "台湾危機、企業が見るべき8つのサイン 退避判断は政府勧告前に - 日本経済新聞",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13cE9wS1IwaWoxRGJQNHRiUHEtVWRvaFFvSVFkYzMyejZmNnIzNnVPSFJEVUFBMlNpVU9uUGNyT29lb3JCRjRHWXRILXpJUWdNWWdUX01ra2xLVWVVci1ZR0hYYUFOMHFJaFFnbg?oc=5",
-    "date": "2026-12-04T15:16:22+00:00"
    },
    {
     "title": "ダイソー、商品の店舗取り寄せ停止 不正アクセスで顧客情報26万件漏洩 - 日本経済新聞",
@@ -428,6 +423,11 @@
     "title": "米ワールドホテルズ、会員制度を統合 27年1月に始動 - 日本経済新聞",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jT1BMLW1teWNtWVFPNTdyUG10NU1OSFZ1YkUyU002eGlTeVF6TWZGRFBEQVBaeWNTTFNsSVVIbm9odTlRZ0xKY2YtYUhNMk01Q1hqLUZubmpOQTk0Z0V3MUNSVDVJR2duZ1ZuYg?oc=5",
     "date": "2026-12-04T13:01:07+00:00"
+   },
+   {
+    "title": "ファルテック、英子会社を台湾ミンスに売却 27年3月期最終赤字に - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2SVZnd0hEOXpzWWs5Yk0tWVEyX0NnZXhyY3ByZUdnMGVfR2NOc3RONVljX2dqN0NiZVhtOE9jbkkxRm1Pa0JYM0x2SzhfQzJBN3kxaS1RTU5HSlBuV0VZRzJLYk9od0RJUXFHSg?oc=5",
+    "date": "2026-12-04T12:48:25+00:00"
    },
    {
     "title": "人気ドラマ「VIVANT」の映画、初日興行収入17億円 歴代最高確実に - 日本経済新聞",
@@ -445,9 +445,19 @@
     "date": "2026-12-04T11:09:20+00:00"
    },
    {
+    "title": "争奪戦のかどや製油、三菱商事もアドバンテッジ提案を支持 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nY0ZMQTc3aC1KWXhqb2tiSEFHUmdMSkFYSW5ITmF0MjdwYy1JcGVpZzBmMjZ6LXp6VGpwZ1JfaFJ0MGx3eER5eTlUSmJ1OW1Jb1ZmMkxzeXhiMDhMWGxvc3ZNOGRzZWRnXzBseg?oc=5",
+    "date": "2026-12-04T11:00:00+00:00"
+   },
+   {
     "title": "26年の国内IPOは58社、13年ぶり低水準に グロース市況低迷響く - 日本経済新聞",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yZFV4eDB1OUlXcTJmdVBwQnBrM2Vnb2UxdGY4UGphbGQ5cmlKZm5kUHRSTmtmNzJ6RHViSkdlYlRuQWwtNXdPa2wxN2NxUExWOWJxWTdpQmQyWlkzMktYaV9MS1NOMWxTeV9DVQ?oc=5",
     "date": "2026-12-04T10:27:37+00:00"
+   },
+   {
+    "title": "岩井コスモ証券、米国株の夜間取引に対応 9日から - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvaThyemJxWnJ1R28wWlVlaUU3R2ZVdnJiQnpIdVAtSWwwa3F1MFduMDI4TUk5U3BEc1ktZlV5R1hwOVFfZWR4N29NSC1PVFJRdmVFaUdoZFJYRTZRckxJUk9TUTNrSHVNSWR5ZA?oc=5",
+    "date": "2026-12-04T10:24:26+00:00"
    },
    {
     "title": "［社説］NVIDIA疑惑 半導体流出の真相解明にはほど遠い - 日本経済新聞",
@@ -463,6 +473,11 @@
     "title": "麻生コンクリート、福岡空港にもJIS不適合生コン 建設現場が出荷先に - 日本経済新聞",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2VWtGcUFBTGhzYmxVai15ZGtLM2hBT2lfV2pJT0tsZ3hNRmZqdkhCd0x6N2pCUWpEYWp0Z2xaWVlIdWUtTnlrWXB5eWlJRDlKVXRaWjB6dGFMVDR4WjRUUFU3QzJ2c2JSU1R2Tw?oc=5",
     "date": "2026-12-04T10:00:00+00:00"
+   },
+   {
+    "title": "京王電鉄、情報漏洩の対象者数が増加の見通し ランサム攻撃で - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPMFVzaGl6Sm53T0pNelg5OFY4dmVBWVJzQkJOaGFFeXI2Nzl5VjBvb3hDVVZsOERxRzkwQVVWNHgwcFVESmtsUTBObUllT3ZWY1ZQZ3g3aGtOUE80ZHJGa2NoNzVlVWFHODQ0SA?oc=5",
+    "date": "2026-12-04T09:58:19+00:00"
    },
    {
     "title": "ロシア連邦核センターで5人死亡 「製造施設内で火薬爆発」 - 日本経済新聞",
@@ -495,14 +510,9 @@
     "date": "2026-12-04T08:57:41+00:00"
    },
    {
-    "title": "大阪・豊中市の廃校跡に300戸の分譲マンション 三菱倉庫が開発 - 日本経済新聞",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WV2xxTHR5Ym56aVNKazdoZ3FNOER4SkpJNGxKSXYyT05YT1hDLVFfQW9PZE5MWVZla0hZV2phWFBsMGNBZEFtNXY5Y0V6LWI3WmNRbVJaNlVucnl5Q1F1Y0pfR1hWM0ZkRjI4WQ?oc=5",
-    "date": "2026-12-04T08:50:00+00:00"
-   },
-   {
-    "title": "ネットの暗号技術とは 数式活用、盗み見・改ざん防止 - 日本経済新聞",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBISFpOWkM4Y3hrZnp4VFhBS1Z5aEpmQjUtNXZoOXl1ZFNoQktXX0g4QkRLb0ktT0lhVDQ3cTVzdGt6MkdralpDSTRST3lYY0E0eDZydTQ4TjFFdG91TE5ZSGEta1ZZekRULXRjVw?oc=5",
-    "date": "2026-12-04T08:45:43+00:00"
+    "title": "ムンバイで住友不動産1兆円開発、初号オフィス稼働 交通網刷新で沸く - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vS0lfTElWaTNUbVdyQUh1ZnNOaUpPQmwtVEtWMk1UY2Zydk1USGpUV2o1Xy1UZDNQUVhyOGQ0R1lqekh2OGwxZGF1bVN0Mm1ZZnBGZ3ZtakZDSnJJb1hnbDdfaEFFRGlDQndYWg?oc=5",
+    "date": "2026-12-04T08:45:00+00:00"
    },
    {
     "title": "楽天証券が顧客への被害補償を検討 情報漏洩、みずほと共同調査 - 日本経済新聞",
@@ -535,11 +545,6 @@
     "date": "2026-12-04T07:53:40+00:00"
    },
    {
-    "title": "トヨタ、金庫株保有比率を15%に引き下げへ 再放出懸念に対応 - 日本経済新聞",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BbENqNTVZNW5OQlczZEU5LXBSTTBiQkJmTGhrcFhqUDZpMXRmT1Eta3RuU05LWlByS05rbHV1Y3ZGTFJ0N05EOHV4RXBjU0J4SzZkZFFWdDJfXzY3WkI1NHJ0RW45Q1BGSEdVSw?oc=5",
-    "date": "2026-12-04T07:46:30+00:00"
-   },
-   {
     "title": "量子計算機登場でも安全な耐量子暗号、専門家「1〜2年では移行困難」 - 日本経済新聞",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jNEpTUEpuOTJjcU1OeV84ekVCYndwUF9YaUlURDAyYnpuSnpUNzZpbGxsUXdHa2dDaHI1bW4tTUVURVFHZmpSRjhxRU8tWllpRWRYSlpXMnFTLV80WE1DdW5pbFhRRTZXcklmQg?oc=5",
     "date": "2026-12-04T07:44:35+00:00"
@@ -553,11 +558,6 @@
     "title": "シャープ「世界の亀山」に思わぬ高値 ルネサスへ売却、新事業元手に - 日本経済新聞",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81VkcyMEVURjV4Ql9PS1RkSGlVWUotMUY5bHRPQWtjNHJOcTBicWx2MUxFYmI5TWxDYWtmLXhUYy1qX2JJX3JKOExwcmNVSmxTa1ctdjlvYmduNTcyX3hpQ09TTTJKNjBnYzNrVg?oc=5",
     "date": "2026-12-04T07:08:32+00:00"
-   },
-   {
-    "title": "韓国株4日 7日ぶり大幅反落 「オープンAI」ショック直撃 SKハイニックス6%安 - 日本経済新聞",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCc1B4eDZsN3hENVNyc3VQd3hZeUFTVjZoOGJRaTBvLUMxQmw2QjBRYlRaTnQ3bjNNTjEzY1BtR2Z3WXdUZVozNDdjQXpiaVZXQ3oxRTRlRV9ZZFM4aS1HUVp2WTZfRTExWDBETw?oc=5",
-    "date": "2026-12-04T06:51:47+00:00"
    }
   ]
  }
