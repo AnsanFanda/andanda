@@ -1,111 +1,564 @@
 {
- "updated": "2026-12-18T09:19:33.645060+00:00",
+ "updated": "2026-12-18T15:54:34.348735+00:00",
  "tabs": {
-  "要人発言": [],
+  "要人発言": [
+   {
+    "title": "【画像・写真2枚目】高市首相、G20でトランプ大統領とまさかの“立ち話”報道…“いびつな間合い”に専門家が懸念する「べらぼうな要求」 - 女性自身",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TMi04N18yeG1zR195V1Y3WjFnNFdTcnU2ZW9HZWR1UVVfY3VMcWtPVnEwalFtem0tX1hQUnJNZTA0NS1LZWR3MjYyTTFqWVNtX3NVSA?oc=5",
+    "date": "2026-12-18T10:37:36+00:00"
+   },
+   {
+    "title": "日銀総裁会見：識者はこうみる - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04dW5hQWZVQ2VrVGd5bXlMRXJaYjNmVHdyZFZEYndJMWNCUmd6bTE3VVU1bWZmV2xrTW92eVdMR2xvRGYwcG5MSzUxU3l5OWJhUEN0NUtfNnp6UEFrMjZYb2RwVlpSVEVad294TXBFRmRqV19aV29MSENfMzQxUQ?oc=5",
+    "date": "2026-12-18T09:44:09+00:00"
+   },
+   {
+    "title": "ドル円、一時161.48円まで上昇 日銀総裁の会見中からの底堅さ継続(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLWVoUkFmQkRaRWpib3JsR293b3hERmJMLU9BdllLT1daVHlqWS1FYl9TeEZrV0t6ck5WNUJ2S1FSdHIzVjRyWVd3RmltU0xfdTNrY0g0QmJyM2ZXRkRsdDZlMUpIcW13enpBV1dUQ1BabXFvUWpaNUw3M2RuWS1oU2ZKN3ZybVE?oc=5",
+    "date": "2026-12-18T09:29:48+00:00"
+   },
+   {
+    "title": "日銀、政策金利1.5%に 植田総裁会見をチャットで解説 - 日経CNBC online",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtQUVCVUVMTTRvd2k3dGZoRS15aV9abGlBR3hDdlJ1RFBkMDFXaVNSQVNzWEJRTXI3SGlFZFlfaXI2TElTOV9qQ1hDWW5kTjhLS2ZUdQ?oc=5",
+    "date": "2026-12-18T08:50:00+00:00"
+   },
+   {
+    "title": "台湾めぐるトランプ氏の発言 中国政府が「不正確に引用」 米当局者「政策変更ない」 - khb東日本放送",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02bEtWQTRaR093a1Bwc2xtM2ZkOW05OGN4b3RiQ2owOU16VWVFMVh3bmF1dFY3b1pabHBRR1JDRnJsYktsX3VHZU0xNm1WNU0?oc=5",
+    "date": "2026-12-18T08:26:34+00:00"
+   },
+   {
+    "title": "台湾めぐるトランプ氏の発言 中国政府が「不正確に引用」米当局者「政策変更ない」 (テレビ朝日系（ANN）) - Yahoo!ニュース",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWHdyY2xBWlhNT09yUVVFTFZDS3A3ZVlGTURmOXREdmdrZHRTOE5PVmJCT3diZm1rMmtPeG8yeHA2LWNETjI4dnZ1MnN2TGFWU0M3Q293M2J2dWpnRnR4SFpLWmRsWWlOb0hPakM5M2tKV2o1bkdtYU9UMmQ3THFtS04tbzY3OGptQW55VS13?oc=5",
+    "date": "2026-12-18T08:20:41+00:00"
+   },
+   {
+    "title": "【動画】日銀・植田総裁会見 政策金利1.5％程度に利上げ決定（2026年12月18日掲載） - 日テレNEWS NNN",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50Q3hhMnhDdXNjM3B3S1JIZFpOekJqSl83ZXBCTnlubmVZM3VSMkUxdFY3UmJTZjRxMUxTWlNPNHd1cjNHUE5BaXl4SVhSNnNTZGwta3ptMmdlUk1ZU2hsVzExTHQtazRscmYta3JVTGd2akFGODgtWDdUQjM?oc=5",
+    "date": "2026-12-18T08:15:01+00:00"
+   },
+   {
+    "title": "習近平に丸め込まれたトランプ 米中同盟国発言と高市政権を揺るがす中国の狙い - Forbes JAPAN",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQZl9zUUtpSHBRVnRBZDRXQ1ZqaVFTTUZqMXloeDhoby04TUZPQTFxa0lzd1MyeVhvekxfVWJ5RXZtRHIteG1BOHF0Q210T1U2dXBFLWx2RkQ5QQ?oc=5",
+    "date": "2026-12-18T08:15:00+00:00"
+   },
+   {
+    "title": "【ポイント解説】日銀・植田総裁会見読み解き＆エコノミストの利上げ予想…6月に2％予想・3月1.75％、早まるケースは？ - 日テレNEWS NNN",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40c2I5S1V1Zm5NdWpRY05RV056cUlmZ3FJbHA2UTFLLURqYnBvZVRJRnUxVktWdnZmMG1kUHpsX0lZYTZMLTlJWFJGYnZRSVRweE1zMXAxSW50TlMtWjBUZnlobHc0OTl6c0RwSHZvMHhlcjFZZzFwdjlGWXA?oc=5",
+    "date": "2026-12-18T08:08:01+00:00"
+   },
+   {
+    "title": "東京為替：ドル・円は下げ渋り、日銀総裁会見後にやや戻す - ｄメニューニュース",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdmd6aEVfWmxSaG1zUWMxYnF1VXNRRWpsY2xnTHp4NjBYaGJKcV91Z1dkTTRIempnMFNORWdhYjQtRXBGN1lkLUozeHpheVVEWG1ta0FBLUZVNTNmUzNxYmRiTzRtWU9DMTR4ODhBZUl1M21peXJNaWo4V3l2TGg4c0l4eV9uLXPSAYwBQVVfeXFMTWRtN1l6Y2pZRkJUTW0tSHFaT2w2V0JZUmVFZWFYc19tcUlJeEtQRWJJcmxCVVVSc25OQjBzMEliSDM0dUJYRWVDZDRPTmJfTVFzRGl2OURHUXotZW1EdktUcnNaQUE1dnpQek5iNE80X0tlVkwtS0daR2NRUzJpaFcwNDNYeG9ySWw3QTM?oc=5",
+    "date": "2026-12-18T08:06:00+00:00"
+   },
+   {
+    "title": "トランプ氏、米中会談「譲歩」の変遷 4度目で習氏に与えた「危険」な言質 - 日経ビジネス電子版",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yS3lMamYyRWNPWVUxYk1WNEpfUXcwSXljOHVKUDAyMGFQS1ZoQV84VVQ0N0g5V3RxZkNRRzRHMDZFNVZlMHBFVVdOUzhJWTBLVklmYVljU21sU2RYamgzZUNCMDZwbDA?oc=5",
+    "date": "2026-12-18T08:00:00+00:00"
+   },
+   {
+    "title": "【要人発言】日銀総裁「今後の政策決定、毎回会合までに入ってくるデータや…」(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzlmZlhiU3cxUzVWZlkxQ3Q2SlJXSmlsTEY5SXVzQUt5dElodFIxSVZVakZzNDFtZXRoUnJMRTNLOHdxcmZJTjlrZmNITzdaZC1fZHEzbjRzZVVEUl80SXp3c2R1b3RSYjZhODhhTVBIOFpuTzhZVjRIMDFBcjRaZnEzRFZ0Z1U?oc=5",
+    "date": "2026-12-18T07:43:48+00:00"
+   },
+   {
+    "title": "【要人発言】日銀総裁「今後の政策決定、毎回会合までに入ってくるデータや…」 - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hbjUzRG12bEJwZTRaYlJkMTBadFJBeEhPV3VoNm1YcEZVUk4waWdfZkhRN3dXeDZ6SmQxVzNVbzZhWW1nQkRYcVlOV3NxNnRMQUEybG8tN3RJdzhQUXM3X2NpbHF4dnBTNG9iaVpINm4?oc=5",
+    "date": "2026-12-18T07:43:00+00:00"
+   },
+   {
+    "title": "植田日銀総裁 会見終了 - みんかぶ FX/為替",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yQU5UejMyTWdrd3BfMWNVbkFiVnB5TVBZemQ1bFFMMVpVWlJsY0Qza1JNRzhtaWRwbnVydHNkU2pvOXR5ejFVQQ?oc=5",
+    "date": "2026-12-18T07:37:50+00:00"
+   },
+   {
+    "title": "【要人発言】日銀総裁「来春以降にインフレ率鈍化、消費は回復していくと予想」(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdDZiaUNZR0tPaDhIQUFaQXJLaVVVMlBnZkJ0UU9JYkhxQTFxYnl4aGgtR3BCZk9vWUpfalRkT25nbjJ2cV9mTlAtR1c1cU5qQ1ZBRG80bkQyVzVUOV9RWDRRVU9DRzhrVlNvNFJkU0NxRk9vQUYta3ZTci1aT1dJM3NnMHZqdWs?oc=5",
+    "date": "2026-12-18T07:10:05+00:00"
+   },
+   {
+    "title": "植田日銀総裁 中小企業の一部で利払い負担を指摘する声が徐々に増えている - みんかぶ FX/為替",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOQjBraTlPMjhSUjN0dFFyMVFmNHFHTDFTSVk0S3ZGYkpwUUhyMHFEbHlqZ1h4U0RHYkVVUE92Z3NFb3FWMkJ2WA?oc=5",
+    "date": "2026-12-18T06:56:50+00:00"
+   },
+   {
+    "title": "【要人発言】日銀総裁「固定金利で長い期間借り入れると、市場金利上がっても…」(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOVpCNW9CMGs1Y0Rwb0hMc2hBdDdPc1hHTGpnaVpKb3dkQlZNTjdSOU5pNDkydDl0RXJsOGpBa2RFdENORTFWYjQ5ZjhKLUNjOWpqUFlORW0zYXlWYkp3ZlkzNnlGU0EwYXdCNWxLZlJaeDEyTVAtRDQzbi1uejAzaFdvei1RLTA?oc=5",
+    "date": "2026-12-18T06:54:03+00:00"
+   },
+   {
+    "title": "【要人発言】日銀総裁「為替は経済・物価動向判断に重要な要因」 - Moomoo",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YRWxWOHdGQ3MtdENkOUZaNTloSjJQQnpmbTVWNUJfZUVnX3p3M05POFVieGFuTlJzMEViRC1GcVU2cER1dkpQekF0QlJmWkl4TWVza210U045UQ?oc=5",
+    "date": "2026-12-18T06:52:24+00:00"
+   },
+   {
+    "title": "【要人発言】日銀総裁「中立的な金融環境、具体的に言うのはなかなか難しい」(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQTBBTHQ1eFRhM2FqZ2VZNk9TamJ6ODBUUkxWdzFpU1ZGbTN4RWF2OHpIRUIyZndJTkhzQkNSTzZCanpHOTdqNTVkNnR3UjFqUWI5VUNYN2U1TDdHSE9IblcxWnV3TjV5QUZNWHRDbnhfTE8zWG00QjFVaVNFSklJRWoyS01nN0E?oc=5",
+    "date": "2026-12-18T06:51:17+00:00"
+   },
+   {
+    "title": "【要人発言】日銀総裁「（今後の利上げについて）特定のペースは念頭に置いていない」(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSFdaS2sxcGRNNUZPem5HNFZCNzRVSDR6Um1JZzFId0xRcUN6SmgyZHB1WUI3XzNCQ2pqWmJUSU1jejVPM2M2RmlpNDIxUFV1am54TU5zSHRfOTFvWExYYi1uSkRDT3R2TklCd1pjcklmTHl4X2RQZDYyNU9LUG1acnJZVjd4cms?oc=5",
+    "date": "2026-12-18T06:46:17+00:00"
+   },
+   {
+    "title": "植田日銀総裁 為替動向、経済・物価や政策判断で重要な要因 - みんかぶ FX/為替",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE02ZEt4elVuZ0lHU3dsUkp1TkRoVGVPZ0pBaTljS0t2NmR2UFFlUFkzNmRGdV9UcWVPOVhyVGdBVmhhN2h3czVUYw?oc=5",
+    "date": "2026-12-18T06:42:49+00:00"
+   },
+   {
+    "title": "【要人発言】日銀総裁「為替は経済・物価動向判断に重要な要因」(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORkVTbWQyX2pPQVBkWlJWUkVTbkdvbFRVWG44czktS1lfUzhMdXN5NEV3WWNtX2FBWnI4UjRMdVR5VE84VVdjV19sYmNoUFZybzRxNkZXZ2ozcUg5T3dsbGQwMkl0dmlNdkpvOXdCZWJYN1ZHeXNDUFJxdU9KLW5udW9mQ0JuUW8?oc=5",
+    "date": "2026-12-18T06:42:03+00:00"
+   },
+   {
+    "title": "植田日銀総裁 調整のタイミングやペース、中心的な見通しの実現確度やリスクを点検しながら検討 - - みんかぶ FX/為替",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA5R1RsLUUzT3gyRTJodTVTSjZTdXJZSjVLSFEwMTRSbHRqY1BuNHFrT0l6UjRvZk5TWS1NaE5CLVNYeW81Z19tOA?oc=5",
+    "date": "2026-12-18T06:38:50+00:00"
+   },
+   {
+    "title": "【要人発言】日銀総裁「基調物価は2％目標と概ね整合的な水準…」(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMWJSU0ZLbDZPOS0tYU4zTTZ6dlFCb09mOGt6TEFrVmkwTEFzY2Jtb2tPVHJOSVNVSmduTmtkRWpuR2FMMEJTYS14YW5QSG1ZYUd0X3hicnlDOWNxR1BBUGNsdWhONzNUTDdfM2RxVVFCSzFDZ2g1NmE2ZllUcllUeE9TTkVoY3c?oc=5",
+    "date": "2026-12-18T06:35:48+00:00"
+   },
+   {
+    "title": "【動画】【ライブ】植田日銀総裁が会見 - 時事通信ニュース",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCc1Q4SkNtNFQ4WnpzQ0FIVUg1c3RraVJfU0M3ME5hTk9nempWdFZwVUFtTU1rZTNRaGhlR0ZMb0NQUS1oRUtSMW1LRDVKZ28?oc=5",
+    "date": "2026-12-18T06:34:39+00:00"
+   },
+   {
+    "title": "植田日銀総裁 会見始まる、声明文を繰り返す - みんかぶ FX/為替",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBGM2hsYUZMT3JSd0liWWtDU2F5MFo2Z195YzBqUzRtTFpoQUVGbWo2Q2NIS3gxZ1phSlUwcHEtd2tNOHl4V1Focw?oc=5",
+    "date": "2026-12-18T06:31:50+00:00"
+   },
+   {
+    "title": "中継・日銀総裁会見 利上げ決定 - Yahoo!ニュース",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaRll2QkU2SFZYUUVvZ1BIMko0WnJVaVg5LTBtWDRNNWUxbUJsdWpJQXp3OU1vUTNWUXU4SThKVTgyTU5oMVlyajV6QVJVcTZB?oc=5",
+    "date": "2026-12-18T06:28:33+00:00"
+   },
+   {
+    "title": "中国政府発表の台湾めぐるトランプ氏の発言は「不正確な引用」 米当局者が指摘 中国側は「台湾の指導者の考えや行動を支持しない」と発言したと説明 - TBS NEWS DIG",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ZXUyMkhPN2I4WTRSQnJFY2pBZWM4TzNTTVhyR2w5TGsySjNvTnMxRG1wdjJvQ3hZbnFuQWRqZzRvMlFORmZ2R25XeFE1eTlDN2NrRy1scHJFZ0ZpWTRJeVo1aGpFTzkzeWhyWlVYUHNKVVg1?oc=5",
+    "date": "2026-12-18T06:23:19+00:00"
+   },
+   {
+    "title": "トランプ氏の台湾発言 米が反論 (2026年12月18日掲載) - ライブドアニュース",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zaWwwNEdsTmJ4Vm0xV09nUzRRTG9FZE04LTVBZzFDNGhVZl83ZzZfTFpPU0NXRUVvemI5ekhMR0NfNGVvekdyUlFMTC1wNkdzS1NxR3JJbHJtS003VUE?oc=5",
+    "date": "2026-12-18T06:23:19+00:00"
+   },
+   {
+    "title": "【画像】中国政府発表の台湾めぐるトランプ氏の発言は「不正確な引用」 米当局者が指摘 中国側は「台湾の指導者の考えや行動を支持しない」と発言したと説明 - ライブドアニュース",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6UXVmWnJOY3BvUkdVOGhvQ3Z1RFVmbzVXZVVIS3QyNUZUYi1JRHdJclZtQWNBTHR3c0pGZGhUNENSMWUwVDBYdkFtM1BQLTYtX2hManNQWk9mbXBQOHdxQTlKbl9ocXAtNUg4YTR5OC00YVE1MVFQMm9QTmg?oc=5",
+    "date": "2026-12-18T06:23:19+00:00"
+   }
+  ],
   "Bloomberg": [
    {
-    "title": "Yen Stuck as Ueda Fails to Out-Hawk Fed: Analysis",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/yen-stuck-as-ueda-fails-to-out-hawk-fed-3-minutes-mliv-video",
-    "date": "2026-12-18T09:15:01+00:00"
+    "title": "Nike Slumps on Weak Sales; Mining Cycle Renews Caterpillar Hopes | Stock Movers",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-18/nike-weak-sales-mining-cycle-renews-caterpillar-hopes-video",
+    "date": "2026-12-18T15:47:04+00:00"
    },
    {
-    "title": "BofA’s Hartnett Says Stocks Are Flashing a Contrarian Buy Signal",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/bofa-s-hartnett-says-stocks-are-flashing-a-contrarian-buy-signal",
-    "date": "2026-12-18T09:02:12+00:00"
+    "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-kaplan-says-fed-must-face-inflation-before-ai-pays-off",
+    "date": "2026-12-18T15:32:29+00:00"
    },
    {
-    "title": "Goldman’s Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-hatzius-and-snider-on-what-stocks-and-the-economy-will-do-in-2027",
-    "date": "2026-12-18T09:00:18+00:00"
+    "title": "Micron Tempers AI Optimism, Novo's New Obesity Shot Gets US Nod",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-18/the-opening-trade-12-18-2026-video",
+    "date": "2026-12-18T15:06:55+00:00"
    },
    {
-    "title": "Odd Lots: Goldman’s Hatzius and Snider on 2027 Outlook (Podcast)",
-    "link": "https://www.bloomberg.com/news/audio/2026-12-18/odd-lots-goldman-s-hatzius-and-snider-on-2027-outlook-podcast",
-    "date": "2026-12-18T09:00:00+00:00"
+    "title": "US Consumer Sentiment Rises to 10-Month High, Tops Forecasts",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-consumer-sentiment-climbs-to-10-month-high-exceeds-forecasts",
+    "date": "2026-12-18T15:00:00+00:00"
    },
    {
-    "title": "Strategists See European Stocks Gaining 10% in 2027",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/strategists-see-european-stocks-gaining-10-in-2027-video",
-    "date": "2026-12-18T08:51:03+00:00"
+    "title": "Pacific Northwest Storm to Dump Three Feet of Snow on Cascades",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/pacific-northwest-storm-to-dump-three-feet-of-snow-on-cascades",
+    "date": "2026-12-18T14:55:08+00:00"
    },
    {
-    "title": "Kuala Lumpur Looks Beyond Skyscrapers in Urban Revival",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/kuala-lumpur-looks-beyond-skyscrapers-in-urban-revival-video",
-    "date": "2026-12-18T08:49:55+00:00"
+    "title": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks",
+    "date": "2026-12-18T14:53:05+00:00"
    },
    {
-    "title": "Ishihara: Japan Firms Can Absorb Further Rate Hikes",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/ishihara-japan-firms-can-absorb-further-rate-hikes-video",
-    "date": "2026-12-18T07:58:41+00:00"
+    "title": "US Natural Gas Dips on Warm Outlooks Nationwide, Storage Surplus",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-natural-gas-dips-on-warm-outlooks-nationwide-storage-surplus",
+    "date": "2026-12-18T14:42:58+00:00"
    },
    {
-    "title": "UK Gilts Get Little Relief From Surprise BOE Rate Hold",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-18/uk-gilts-get-little-relief-from-surprise-boe-rate-hold",
-    "date": "2026-12-18T07:54:06+00:00"
+    "title": "Carmignac Eyes Adding to Argentina Bond Bet That Paid Off Big",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/carmignac-eyes-adding-to-argentina-bond-bet-that-paid-off-big",
+    "date": "2026-12-18T14:36:38+00:00"
    },
    {
-    "title": "Japan Considers Nuclear-Powered Subs in New Security Plans",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/japan-considers-nuclear-powered-submarines-in-new-security-plans",
-    "date": "2026-12-18T07:41:28+00:00"
+    "title": "Wall Street’s Value Trade Faces Shakeup in Best Year Since 2000",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-s-value-trade-faces-shakeup-in-best-year-since-2000",
+    "date": "2026-12-18T14:00:00+00:00"
    },
    {
-    "title": "BOJ Hikes Rates to 30-Year High",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/insight-with-haslinda-amin-12-18-2026-video",
-    "date": "2026-12-18T07:34:34+00:00"
+    "title": "Nuclear Buildout to Slow as Projects Face Delays, BNEF Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/nuclear-buildout-to-slow-as-projects-face-delays-bnef-says",
+    "date": "2026-12-18T14:00:00+00:00"
    },
    {
-    "title": "Luxury’s Rough Year Leaves Stock Investors Few Places to Hide",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/luxury-s-rough-year-leaves-stock-investors-few-places-to-hide",
-    "date": "2026-12-18T07:15:00+00:00"
+    "title": "Fed’s Williams Says Rates Likely Have to Move Higher",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/fed-s-williams-says-interest-rates-likely-have-to-move-higher",
+    "date": "2026-12-18T13:51:03+00:00"
    },
    {
-    "title": "China Investigates Sale of Sick-Pig Meat in Food Safety Probe",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/china-investigates-sale-of-sick-pig-meat-in-food-safety-probe",
-    "date": "2026-12-18T07:06:43+00:00"
+    "title": "Blackstone’s Head of European Infrastructure Lending Leaves Firm",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/blackstone-s-head-of-european-infrastructure-lending-leaves-firm",
+    "date": "2026-12-18T13:47:28+00:00"
    },
    {
-    "title": "More BOJ Rate Increases Expected: Advisory CEO",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/more-boj-rate-increases-expected-advisory-ceo-video",
-    "date": "2026-12-18T06:56:20+00:00"
+    "title": "BOJ Unlikely to Deliver Back-to-Back Hikes, Evercore’s Guha Says",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-18/boj-unlikely-to-deliver-back-to-back-hikes-evercore-video",
+    "date": "2026-12-18T13:40:29+00:00"
    },
    {
-    "title": "FTSE 100 to Extend Gain While AI Resurgence Cools Off",
-    "link": "https://www.bloomberg.com/news/live-blog/2026-12-18/ftse-100-live-pound-bonds-burnham-boe-ai-stocks-micron-what-s-moving-uk-markets-right-now-markets-today",
-    "date": "2026-12-18T06:51:49+00:00"
+    "title": "Canada Retail Sales Cool as Autos Fall, Gas Prices Ease",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/canada-retail-sales-set-to-cool-as-autos-fall-gas-prices-ease",
+    "date": "2026-12-18T13:30:02+00:00"
    },
    {
-    "title": "Citi and HSBC See Record Winning Streak for European Stocks",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/citi-and-hsbc-see-record-winning-streak-for-european-stocks",
-    "date": "2026-12-18T06:45:01+00:00"
+    "title": "Treasuries Trail Cash in Worst Stretch in More Than Four Decades",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/treasuries-trail-cash-in-worst-stretch-in-more-than-four-decades",
+    "date": "2026-12-18T13:30:00+00:00"
    },
    {
-    "title": "Lutnick Hearing Exposes Cabinet Rifts on China Chip Curbs",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/the-china-show-12-18-2026-video",
-    "date": "2026-12-18T06:40:55+00:00"
+    "title": "Wall Street Discovers Haven Status of Once-Riskiest Stocks",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-discovers-haven-status-of-once-riskiest-stocks",
+    "date": "2026-12-18T13:29:45+00:00"
    },
    {
-    "title": "Yen Pares Gains as BOJ’s Ueda Struggles to ‘Out-Hawk’ The Fed",
+    "title": "US Stocks Rise as Bank Shares Rebound; Tech Takes a Breather",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+    "date": "2026-12-18T13:04:10+00:00"
+   },
+   {
+    "title": "Yen Slips as BOJ’s Ueda Struggles to ‘Out-Hawk’ Fed",
     "link": "https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents",
     "date": "2026-12-18T02:57:38+00:00"
    },
    {
-    "title": "Copper Falls as Fed Tightening, AI Woes Keep Pressuring Metals",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/copper-heads-for-weekly-advance-as-ai-trade-spurs-profit-taking",
-    "date": "2026-12-18T02:35:08+00:00"
+    "title": "Latest Oil Market News and Analysis for Dec. 18",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
+    "date": "2026-12-17T23:01:58+00:00"
    },
    {
-    "title": "US Stock Rally Fades as Micron Cools AI Optimism: Markets Wrap",
+    "title": "Stocks Rise as Options Expiry Adds Volatility: Markets Wrap",
     "link": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
     "date": "2026-12-17T22:19:55+00:00"
-   },
-   {
-    "title": "Inflexion to Buy Charterhouse’s Stake in Pension Adviser LCP",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/inflexion-agrees-to-buy-charterhouse-s-stake-in-uk-adviser-lcp",
-    "date": "2026-12-17T17:31:37+00:00"
    }
   ],
-  "Reuters": [],
+  "Reuters": [
+   {
+    "title": "ＵＢＳがＳ＆Ｐ５００目標引き下げ、利上げ2回予想 ＡＩや金融政策懸念 - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTkJGaXdWdjhaMXgxRE9naWw3eUdhZy1Ua3ZlVWExZFpqeDZBMmREQ01BUlhIZzZNRVVQTE9teGpHZFdoMXc4R3ZfZkl4VmJ0aVBETFJodkc0RTNEZngzODY2TUtJdEJDX0JOMEtYTWRac09VZUM2SVluYzZKdGJlc2xuZGtSU2hhdDAtLXYyc2U?oc=5",
+    "date": "2026-12-18T12:52:20+00:00"
+   },
+   {
+    "title": "IONQ.PH - | Stock Price & Latest News - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tWldyX1hPTzF3ei1BTGpSUXg4WWd2QmNOMFJ4R1ViUDktbDVZOW0yYzU5YVFzUjM4VXV4RXJ1VElvU2lPTUoxWHdPVC1tdzFpejU0UlVSTXlnaGZjS0lFenJRcw?oc=5",
+    "date": "2026-12-18T12:22:38+00:00"
+   },
+   {
+    "title": "PIPR.DY - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OanN3Tnl2amttRndhMTJmc1h0TzhWQXJ6Yl9BM3pzVW5WY2RrekNLcHo0ejBocXNFUUk2N0JwWkptYnR5ZFJTdTZyVVhYNnkxWEd6ZjJZZGZSZmN1Z1V0VnAzZXlmNS1HbmhVcXRqVHBUdw?oc=5",
+    "date": "2026-12-18T12:21:52+00:00"
+   },
+   {
+    "title": "3398.HZ - | Stock Price & Latest News - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zR2cxcy1XRmtOczZJUzU2NjJNUUJJNEhwTDYtX3MxU0RaMUVFRUpib2lPOGpWb205M3ZtMGc0WUVHYjBvUXBMLUJlWDN6VWZXc2lUMHhQYVVNMDhDWmJvRUFGTGtOdmxyRktnaA?oc=5",
+    "date": "2026-12-18T11:47:24+00:00"
+   },
+   {
+    "title": "PTMGF.PK - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jamo5MHRENFZaYU4wWEZ2Q2hjd0FIZWJPUlpyUVgxT0p5YU5sX0xXZHlHQ2NXVjl5ajV1WjQwV3c3RzVSZnVCLURaNUdTTTU3X3pMeE50N2hXcE8tWnZOZDdDRDZYLW9BYUdjdEVn?oc=5",
+    "date": "2026-12-18T10:52:46+00:00"
+   },
+   {
+    "title": "来年3月も電気・ガス支援、高市首相が表明 ガソリン補助の出口凍結 - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWNaVHp1T3BDZmhjWXNZMHNOdWlENG5SZDFHMUVuT090WExkOV9iT1dpWHlIVmg0WUpRSFdwR2dnM0VtUThhTEZfd3A2X1ZaZGlQNUFKRnEwbzJnM2NVYnk3TVRwU09QUmhxaElNTDhjRFg3T3hjbFFhNTFGbTNqVkpGTQ?oc=5",
+    "date": "2026-12-18T10:18:46+00:00"
+   },
+   {
+    "title": "5958.JNX - | Stock Price & Latest News - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTlh3QzZINEJCQ3AtWjI1c2FUaGJLbTJKbVRfUHdMR29FaE9QdHV0RTZKOHFGZjhJVWtKYkhNeTNRSFhTVGF0LUJudUhkVjdKMUJFQkFHcnNrRDkwdGJrRVNMSElYS1ZqWHRnYTNPY1lVMlZEU0hlTzBnZGx3SVZ1emdwVWZtTE5KX2c?oc=5",
+    "date": "2026-12-18T10:17:03+00:00"
+   },
+   {
+    "title": "日本は「戦争国家」化、北朝鮮 安保3文書批判 - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSlAyN3VIUFZoZzhQVVN2Zkh0MF9lYmtzdHpwaUdwMS1NbmR4V0J0Z1R5TmF3dzkyb185eVpQVElMRjk1V1A4Vzk4dGYtR09iSlVhV0E1Q2wwS0gxRmc4VWJXMUpXV0VvWXlVT0dmRmNhSnFJSHBJUGx2alBSc3VraFcwZHZOdFk?oc=5",
+    "date": "2026-12-18T09:53:43+00:00"
+   },
+   {
+    "title": "ニデック、子会社製の冷蔵庫用部品で法令違反 影響懸念し申告せず - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16a29hS1FYOTM5aUlLb0w1TnplSGxkNmdtcVZVWDd3cGpjb0UzXzBTeGlselhOaWhKbHpjTERoUmtFa3RhNTZnV3ZVdExvRU84a0I4c0NRd1haV1ktcXJiNVEzc2lFemdBc2Y2YmVBUDBLZTdJaFZkakUyYjRiRjQ?oc=5",
+    "date": "2026-12-18T09:50:50+00:00"
+   },
+   {
+    "title": "7570.T - | Stock Price & Latest News - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1REdXM3UzWXpNV1AySjJrdS04NldoN2lVdmVXb0VOMjItS2lGYnRZWjlNT1U0akxQczRKRGpnVlE3MG5uRjBnX0p6czZfTEprOVlIWmJGLWZzQVJDU1d5eg?oc=5",
+    "date": "2026-12-18T09:25:47+00:00"
+   },
+   {
+    "title": "為替の変動、「金融政策判断で非常に重要な要因」＝植田日銀総裁 - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaV9ENWNWQWNGd3E5VmRPbm9lMHlJUndzWlVOWm5HNkJIa1RZV0ZhazEtY0NlUElBTWlJS0JXcXhNZU1vellnQlNuWEVfcE1uMGxqZVlNTVJXQ0QyYzdOZ3NORkJ5Wi1tdE1LTlFLVlM5OEhPR2YtTnhjVFpJakVoeG5KMmJiTmxkRHFaU1prckc?oc=5",
+    "date": "2026-12-18T09:09:41+00:00"
+   },
+   {
+    "title": "日銀、7対2で1.5％への利上げ決定 利上げ後も「緩和的な環境」 | ロイター - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SUUVyMmhxMlphal9tazljclpqRVYxWTUwelhOeksxcmtuRU5wVDJWeU44OTMxU0x0NFJ6VVplVWRpdW04bnJYXzYzd0hwZGo2TGM2X19vek1wdG02NzBuTTg1VkVoVHZDQUJZak91WW9IN2hYTWI2MUhMMWtoV1E?oc=5",
+    "date": "2026-12-18T08:57:57+00:00"
+   },
+   {
+    "title": "STORBs.CHI - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRFp6aVg1WjFDdTlzazVWQXZ1M2R4Z3FpeXZQbndFZjR4R0h1SWpCU084Mm5QWkIyUGpuaTNyaWVkX2NyV1ZHV3huWkN1YWpUNkYwSDktQml0dEVZUVFYUDlOSl82VWRRcUFCZlNWOXlHUktUTXd1eE9MM2JIdmNVOGt6Z1lUeEZvZlRMQTBLUVo?oc=5",
+    "date": "2026-12-18T08:53:08+00:00"
+   },
+   {
+    "title": "GIND.MU - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kWVlhMVNlaDVKYjk4eGVNM25ZTHlqT3Z4azJGakY3MkN3MEhIaUdDOVc5M0ZrM1ZtOFdxSTR1bUxpQWdQbUtXSThxQjhZN3NySE1xOW5xWVE5MGtpa0FzeFVTMlFZTTdMZjRCZXc3QXRMVDlfWWF0ODctOA?oc=5",
+    "date": "2026-12-18T08:52:50+00:00"
+   },
+   {
+    "title": "0OKH.L - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORXZsb29JaFBmTG1md09ZNnR6b0FuWmtqT3Y3WllJUmlxb0FDRUZGMDl1TE9jLU5ibWZRQTE1Wm4wOC1lT202SWRuWGU1R0NUQXNnX1A3TUU0MGcxV2c1eGtwOUFaaEpVVFJDZU8tTjEteUx1TkxUVmQ5V1JuWkd2ejVuRG1jUGNsYlE?oc=5",
+    "date": "2026-12-18T08:48:29+00:00"
+   },
+   {
+    "title": "000601.ZK - | Stock Price & Latest News - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CYkdlLU9rRk9rWVhsbnduUng4YzcxUFoySUtxNWFCemd4enJpZHAyS1J6Tjk3cDZyQVFQdnNyN3hlUzV5ZDdjcHdTNDAyWW53MUhkdmF0czRHUE5yc1VfZlpoSzcyRko5bThKVEU4TUlxYWRjazhBRm1XYy00Q2s?oc=5",
+    "date": "2026-12-18T08:47:20+00:00"
+   },
+   {
+    "title": "RNR_pg - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tT3NWTnY5QU1WdFF6ZEVGQmI1T3cxQl9kTDY5Q3ZndWNwZVRKUktoMzlGeE45Z1psaGNSOG5SYlJvRkpnbGVPQ0xFdThEVTVaWXZhNjZYWW1zLU15WVhraW10amlDTmMtZl9pOHpBOWJjdC1qT1k2anlyUGk?oc=5",
+    "date": "2026-12-18T08:41:47+00:00"
+   },
+   {
+    "title": "GAIA.ZY - | Stock Price & Latest News - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KQmxtQXBCek5ZZTNOSjhZLVFhZkZEQVpTbGFDRTNPV3gzX3lZZVIzSlNVeEhpNVZmM0Y2bm9uZUsxeFF4UUVkXy1JS1lNcGs0V0pJUWJUS1RNbE9IQ2ZlcjVoLXQ2R3plOTZKVVZZMHMwZFU?oc=5",
+    "date": "2026-12-18T08:26:55+00:00"
+   },
+   {
+    "title": "キオクシア、東芝フィリピンのＳＳＤ生産事業を買収 製品組み立て - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjNHRqVktXVFlMSkgwbGRiSXVuM2d4NVJ4QnY3RzdJRU5Kc2xEY3hCaGR5ZjZLRC1TYlVKakpiYkp6YUU3bENNNmNxLTZTOU1vNDlVbW40NlU1emUzMHdMRXY2SndzVlB5UjQ0M1h3QTlEazZMU3I2THF3dFRRak0?oc=5",
+    "date": "2026-12-18T07:36:28+00:00"
+   },
+   {
+    "title": "6208.T - | Stock Price & Latest News - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DY0Q2OGdBZjJTTzk2bUhYN0FyZGlicnc2X3FpVmNOcjd3WVNyV0VNM20zMTZZR2FYLWcwQ0JMNlRGbFExM0FINllrNWdodUdtcmtSbWZoQUE3b0FSYjBYaw?oc=5",
+    "date": "2026-12-18T07:34:42+00:00"
+   },
+   {
+    "title": "日経平均は続伸、日銀利上げ後も堅調 米株高の流れ続く - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTkRqaXlNbHdrNnpzY3FvbWprLXFzaHJBaW1KTzdnTlQ5a3IzbWU5SUlUX0hpUllqX0FBQ2N1M2w4OHY2ZGpxejRCeDFmakFUdnplWGhCemY3cUdYVlpLOVpqdng3Zk9aejhmT0o1YVVkUXpEcWs5SjRCeEVaSWpXbGlsRVJ0QQ?oc=5",
+    "date": "2026-12-18T07:26:47+00:00"
+   },
+   {
+    "title": "1720.HK - | Stock Price & Latest News - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtbkcxQmUyQ2hpemdEc0xIeUZzRkRSN0VQTlNWbDJScldBZXpRd21aQTBXa05INktkLXpmeUNpVWxDN2ZkdlFaUHFuR0FxQWxCcmR1QTlvb2I4T2hHRWpGUUlDTWVQdXZCWWMyeg?oc=5",
+    "date": "2026-12-18T07:19:21+00:00"
+   },
+   {
+    "title": "仏中銀、成長率見通し下方修正 エネルギー高・政治的不確実性が重し - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85Q1JLcUpIMmlrVWY2NkZUM1pOUGxzUmt1NHVIS3pxc2xhOEFvVW9wVFJrbXhqUFpMY2IxSExPM1ltcmhsdXhHcDFMV0JxT1gwdG1Ga1VWeFlKQXBDU2owdm5yZ3EwZ2piOGV3Si13Zm1odzNHZjEyMmx1bmEtdw?oc=5",
+    "date": "2026-12-18T07:11:03+00:00"
+   },
+   {
+    "title": "与党税制改正大綱決定、ＥＶ新課税・都から地方4800億円配分 - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV3F5QzJDa1NZMWR3cUhTR0NnZTBEN1JwOFdyNWVtZDNRaUhMZ2xkQVhqUWx5blRoZlhCQlRIVVhCRnJlSW1VR3d5M3JlaDdFWGx6M0lOcUdnZEZnMWJRaUJ1RTNaUlRhYXo3S3QyajBBc255MTFTazNvN1E0TkVZQjZhTjF3aEZoNVY3NHdSSFo?oc=5",
+    "date": "2026-12-18T06:26:51+00:00"
+   },
+   {
+    "title": "KBCSF.PK - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjdFk1RDI2N3ZQc2ExLXQ4TS1JVXRMUGp6ZGd5NjlVQ1pqY3k1cjZkSlUya3FOVHl6dkJoU09QMDEya0tMdGJraC04YlQzT0RhTWJ2RTA1UUFUSFhjYnh5MVFVRnQ?oc=5",
+    "date": "2026-12-18T06:18:32+00:00"
+   },
+   {
+    "title": "中国車載電池大手ＣＡＴＬ、「軍関連企業」指定巡り米政府を提訴 - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWnVtRWpYN1c5WXVYY3UyMlJnVXQzNkUwMlFmMzE5VWlBY0VhSFB5UkFGbTlxMkV1T0ZpNVVqdzR3TEE0SF90U09VRmY5ZXVvMlZJeGlNLXB3NnNSWktiODVYblBsdnY3NVlCUndHS09wUzRrZ3ZtcWg0ZU1yUWhock5feGdIek0tTnNHcXhmdnBKdw?oc=5",
+    "date": "2026-12-18T06:17:41+00:00"
+   },
+   {
+    "title": "SHLG.F - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1id1dzVGIxeGVHaXRfX0NCZEYzN0QtWnNfZXZOV3pwdUExRzlEXzdKTEVadWxQcU54dnFFN2g1c1k4VmozZVAtQlZPMUJBYV9OSEtsbThfSHVtTEI3VTVjM21yLVVwZE5XZV80RFBzckZ2dw?oc=5",
+    "date": "2026-12-18T05:51:08+00:00"
+   },
+   {
+    "title": "6620.TWO - | Stock Price & Latest News - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHY5eVM4RGIzNWl4YWJLZmpFaWZpRkVuWFFoUk5qZTR6R01qWVVtTVJzb0hGamx3SjJjRWpSUmlyUmdmYUZQWW5oSWVLV012VWd6SG9oYVB0OXBSVTZ5bVJxU0x1RFpCUm1CcThKZVZuWWhvWHd6OV93M05jN19WcW9nX0tZaGJpQUd5Vg?oc=5",
+    "date": "2026-12-18T05:39:22+00:00"
+   },
+   {
+    "title": "焦点：中国、人民元国際化を加速 米政策と中東紛争が好機に - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRbnpITk9YYnI2MEtOTGhsN3BrUm8ySzE4UFFvd3JMNU5NM1hYeGxSamFOcVJrUU01NkVUUHY4dll2NjJjRWhUVHhPanVaczlNRjhXTmVfNDlqVXM5dzlIb0pMOGF4NjhVckZ5UWtLclRZTXliQVdWNTRzNTFKZw?oc=5",
+    "date": "2026-12-18T05:20:11+00:00"
+   },
+   {
+    "title": "ＪＰモルガン、ポスト量子暗号化の目標を来年7月に設定＝関係筋 - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdmhDMVdYdHdKRmg1YXZWek1EOTl1WmluRDZMU0xlMXZfOUlqT2p0bFJsMkhjSWdVYkNZdjA4Rms4RHJfT2g3bFItd1RvTWZwTGktajNJdW92aFlTQVcyVWV0ZjR6eDBYd0k1VG5FNHg3THpHUkpkRzhsOWEweXhzVmo1cFU2dkw0RmpMNFVjeG4ydw?oc=5",
+    "date": "2026-12-18T05:08:51+00:00"
+   }
+  ],
   "WSJ": [],
-  "日経": []
+  "日経": [
+   {
+    "title": "カバヤ食品に不正アクセス、「タフグミ」など全商品を出荷停止 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wTkdwb3VqMUpaZWZlRjBnSXJqOGN0OXZ6bnNtVXItdWRSNlZocThrYWkxdmMwR3FuaUN0ZWNJeXZJaHR3cHVBdUdkT0ROdnJaZTZEOHBudjhKYlhsVjJZVFBia0JnUHdBSlc0aA?oc=5",
+    "date": "2026-12-18T14:16:57+00:00"
+   },
+   {
+    "title": "ファミマ、コピー機サービスで36万件の情報漏洩か 印刷情報が流出 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jYzhvWktYQVdVdjJ2c1VRaTJqSUJjenhjcEFjRjRieE15TjUwcE16d3VHMmF0bWk2dW5aOFdiUUJaeTdkYmlZTWtqb2RlbFJnTGE5eW9iYmVoVnhfMGlDMHhBZ2lSd3daeDM2SQ?oc=5",
+    "date": "2026-12-18T13:06:30+00:00"
+   },
+   {
+    "title": "北海道東方沖で地震、震度5強 マグニチュード7.2 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FV216M0tJMWxwSWV0bDhHUHFPUjI1VG1vWlJvOWtkYUs0RWc4RUI1cTMyeUszZ0gzbDBLcGNlenByd0VxNFpvMHBYaG5kVkNMbEpWc0x4RTYwNjdtaENROThlU3M2eTNmcE90QQ?oc=5",
+    "date": "2026-12-18T13:04:22+00:00"
+   },
+   {
+    "title": "マイナ普及事務局で漏洩 問い合わせ記録5万件など - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LekhpWGZlN3Y2b0xDTWtoc1p5OGZrMVBiUlVwVWQ5cEhEQTZEQWhUUWdTTWEydFVrTVdvTVlNMFk0ZU9rcWhKOUtvTVVBY0hiTVE5b3p2WkpwQkZFaHRDdlBHSWNvV2FaLTFPVw?oc=5",
+    "date": "2026-12-18T12:44:23+00:00"
+   },
+   {
+    "title": "決算:主要企業の26年度経常益予想、証券3社とも上方修正 化学や金融が好調 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLNjZ1anYtdElZS3BOT3JodEdGMWZFdWpickkyc0tLbGlNVEUyMGtzakE5b0tLZ2lHLWEwRHFneV9LT2RvQTYxTTJ2ZllwcnE1NmNYWnAydFNVYWhlMzY2STd5MDdHS2s1Q3lBYg?oc=5",
+    "date": "2026-12-18T11:25:56+00:00"
+   },
+   {
+    "title": "野村不動産HD、株主優待を初導入 系列ホテルや飲食店の金券 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sUGJxcUlYdHNIUzM0VmxhdGhKOEdlX0plWmw5WllsaENvcWxqMkh3T19Ibl9nZXZmYXRjdFp1NDhpYTd1MUs3TzR2V0VZU3M1dV94RkhkUWxLVG5aSGJ6ck8zTFRRdGZsejdUeQ?oc=5",
+    "date": "2026-12-18T10:33:57+00:00"
+   },
+   {
+    "title": "台湾新幹線、JR東海の次世代型車両も導入検討へ 「S0系」ベースに - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43cUcwT0locTlDRXMzQTd4SldaYjFFWk04NVNVNVBsejRuT0R2eldIcWJOTmV2SXhBUlJ1ZlJjMlpDWV9XeENOZWI4Y0JRVHptY1ZVOWhFenlUU2RtMm1iWURFNnJsRVdrUWhuTA?oc=5",
+    "date": "2026-12-18T10:30:46+00:00"
+   },
+   {
+    "title": "AI出遅れAppleが首位、NVIDIA最下位 2026年の市場の意外な結末 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13QUJqR3hzV0R3NDh3ZnVuRWZDdmRMbzROWEdnQ2VkcGVNUFBJU3V3UEROZm5ZNGVRSDJwMGItcUttcHBlOWZZUE8wNDdwdXVka1BsQUNyc3QwbWJsUE0ySF8wNFpyZ1JPLXlJMQ?oc=5",
+    "date": "2026-12-18T10:19:39+00:00"
+   },
+   {
+    "title": "［社説］安保3文書改定 防衛と外交一体で国家戦略磨け - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoV2JCZ0RuMGZmSXNVd1VWQXhSYU1ZV2pPYVU1ZmN0dGF1QjI3cEw2aGVZYkhPLXhBZ2RNSk1EZ1ZqNUNqM3pkanZoYVNNWDFZQ29GMTVNTGlMdVVVTmJIYlZ3OTZvQWR2QVlMYg?oc=5",
+    "date": "2026-12-18T10:09:10+00:00"
+   },
+   {
+    "title": "洋上風力「特区」27年新設へ、政府GX戦略案 金融支援で企業後押し - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hXzA3NEE5eTBkUG1FMTlNcHNhYmhkdENaVHVwRHJvem13S05vU2VLaExuSmNIRkpnTzJXMzl2R3RNV015VHJoeDlJYUp0aE4tSXRzTG5MaFpYc2hKWFlyaENBa3FXYks0T3VVeA?oc=5",
+    "date": "2026-12-18T10:05:19+00:00"
+   },
+   {
+    "title": "山口FG、愛媛・今治市や愛媛銀との地方創生連携協定を解消 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13dzFES2dWRXU2SXRpSndPRHE5NVFpRmZBNGRZS0JOMkxEOUU1b1VhY1RGTjJCX0NKeGpIZHFRanhLeUNuRlhLb21aS1NZTy11YkRjSmRtNXd1WU83YlZ6OEZLcmpwM0pQY25oTQ?oc=5",
+    "date": "2026-12-18T09:50:00+00:00"
+   },
+   {
+    "title": "三菱商事、素材・社会インフラ部門を来春統合 事業の見直しを推進 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Sa0JJaURaZnVJd3ZoSy16SGFHZVg1ZFVtcjZkM1ZkOUt4WVlRV2ZzNjY3QkpkWGhqaTN3am1ESWJPb1Y4R2htLWgtSjJ6dlZ2akhLV1JfdDk0Nmh6RGhzWkpKXzY3Smd2U0ZkTQ?oc=5",
+    "date": "2026-12-18T09:45:44+00:00"
+   },
+   {
+    "title": "AI相場「逆転現象」にらむ 過少と過剰のはざま、日本に機会も - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tZTRQeUMzRFFMUFU2cnlHWnB1MkdLNS04VTVyck1Da1dLS1VRWERwNVNxeG8yeFgzRGw2TmVfTHk3bmtXdVdlekp1RkNRampldXNIUTdSaVVBUjZiTm9vOEU3LUVUelFQNDY1eQ?oc=5",
+    "date": "2026-12-18T09:07:36+00:00"
+   },
+   {
+    "title": "日銀が1年で1%利上げ、高齢層は年14万円恩恵 現役世代はローン負担 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xNVJzV0wwWnV1UHdNTzRHVHVPVlcwOXgtOEh2VVJfRmo3MF81OENuOG5NSlhrT0Z1b0tkeFpkUEJCejlveV8zb1VCUFZGaWdFX3p4VXh1UXc4dHU3TlYtQmFRdjlrLU4ybzR3Rw?oc=5",
+    "date": "2026-12-18T09:00:00+00:00"
+   },
+   {
+    "title": "住宅ローン、固定・変動金利の途中変更ができる新商品検討 国交相 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNaTBXRi16WnI5MmNCN0pTeW9wRzVHbmFpZ21YRjVaUXZiQkxwRTlXZUhFRjJGSFg3eDY2MWoyU1pNU2sxYWthS3NhZC1SWGJJbEM0ZHBEWmRyOFZoWkh1QVdQNWNZSE8xa2N2eQ?oc=5",
+    "date": "2026-12-18T08:33:15+00:00"
+   },
+   {
+    "title": "3メガ銀、普通預金の金利0.6%に 日銀利上げで34年ぶり水準 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZUk9kU0ZjRm9TTjdWZGtfYWJmaVNOdXF4alE4STFSUUdwb0E1bEhyZENpRGxxckg4TnFPQWd3cy1hbmFQSnc0SWVlN1VtSlNVTXZNczJxelNvUEFqbmRBTmdPZHc1d2p3cDJfcw?oc=5",
+    "date": "2026-12-18T08:21:54+00:00"
+   },
+   {
+    "title": "日経商社株トップ10指数ETFが上場 5大商社が構成比9割 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HZ2NWcUl2NzQ5U2JjZmRaSWgwcnVmeS1QZVRobVBvYUhEZFlWUzJWVUtEQmpic2p4MkRHRUthTTdDdWFvejdJVzd3dnhnaWtrQ1plN0ZmUmJjZlY5dXZMLURORWZHS0xiemI3cw?oc=5",
+    "date": "2026-12-18T08:14:43+00:00"
+   },
+   {
+    "title": "ノエトラ、国産AIモデルの開発前倒し達成 フィジカルAI特化で普及へ - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tWFBpT096aVJCYkJoLThQNHdFejF4ZVk4NTF6U2lDYllyZ2h0OFZFSG0zcHdMTnEwUVAzLXNGMWh3NUs5TERVcGhWR3FjWmdwRUhVMl9uMHVqaXpRMVdyVE12VDZPOFA4Ty0tNA?oc=5",
+    "date": "2026-12-18T08:01:31+00:00"
+   },
+   {
+    "title": "決算:ENEOSホールディングス、自社株買い最大1500億円 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UYkx0N0tTeE9GTkl1ZVdJX2pmWjhBUTVPTU9ZZU1heXY5Z3ZURUlDSjBuVlhPRWh0T3VYRHlRWlduU0pwNE9yS3VQQmJIZ0sxdzYwdkRXNHZTWjQ1ZWRJTUJ5UFRUbUVVX0tmVA?oc=5",
+    "date": "2026-12-18T07:37:10+00:00"
+   },
+   {
+    "title": "アドテスト株続伸 米エヌビディア11%高を好感（18日の株式市場） - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02YlREMkxjOXFMb25fVjRTVmFHUDhOWlZ4ZDY2azJROW5tcFRmbzdBa2pDU2ZsZ0VQZnNtdmxzckdxU210RVY1SmtVZHpRNEJQb1JsSWdfZ3E5RzJpbUJCd3NueE1GcDdFSXE3NQ?oc=5",
+    "date": "2026-12-18T07:30:00+00:00"
+   },
+   {
+    "title": "SBIのアプリ利用銀行、13行で利用停止 サイバー攻撃受け予防的措置 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jSGNGOGU3aTUyN0kzNmpBZnRab1pTYUxrX0oxWXc4d0gwdEoyUlZReFdVQnhYTFRXdkZEWEE5S01Bd1cwZDdQSWFhcU1RS2tCZ0ZUWnNRVG9rS0VDVUMyYWhOZE1Fa3BUb0xlSA?oc=5",
+    "date": "2026-12-18T07:30:00+00:00"
+   },
+   {
+    "title": "企業の交際費税優遇を拡充、中小賃上げ減税は要件厳しく 与党税制大綱 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TeDI5TU5LNzVmaFQtWW5rNkM1UmhRa3lHUkZ3TzBISERrSFNoWHpOdlZ2LS1HNHQtOElSRm4xYWFEZEdYOTV2UUVTenNsVG1CYXVXV21ibW01OWhMNWoxajFkS21MbGVfcFZoYQ?oc=5",
+    "date": "2026-12-18T07:30:00+00:00"
+   },
+   {
+    "title": "防衛産業基盤戦略とは 生産強化や装備輸出を推進 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lakt4WjRZa1FZaUJlc0locWdkSGVHZXkxdlZzbExGVmhlOEpmLVBmMG5vWXoxTFV2eXl6QzlZY1ROdERqaWtkS0pDYUw2cjBrODU3VUpuZGdnakZENjlvdE9LX00xem1NdHZZZw?oc=5",
+    "date": "2026-12-18T07:28:53+00:00"
+   },
+   {
+    "title": "安保3文書改定 「総合的な国力」向上へ初の防衛産業戦略を策定 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ld2I0QXlPd0hwbjRPaVIzLWpybFJBQVI0YUhQVkRHaENfX3p1S1V1TUtiQVBMOU5nRV96SklsaElGVUVyNWgwdGRzNUFkQ0t4T1kyTUVEdXhvX2FRWDBnbkRxRXVLanRkYkd5TQ?oc=5",
+    "date": "2026-12-18T07:27:19+00:00"
+   },
+   {
+    "title": "JR東日本の「JRE ID」1.3万人分漏洩 えきねっとに不正アクセス - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nb2pDR2N4bUJfeW9QbmxoN1ZRZ1Y4a1k2VHdWXzVKOFhmRVNsN3pQMVlVREJCWHZ0VG9HNTlPbWJlTTVJNndXM0MxOHdqMmJoSnl0NS1mRVBpdXcwSnVwd1hEQ090eFZTMFNKZQ?oc=5",
+    "date": "2026-12-18T07:20:47+00:00"
+   },
+   {
+    "title": "全トヨタ労連、7年ぶり金額要求を明示 ベア1万5000円 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xZmhjM1VJX2t3MjFFM3VvV01KMFpmWDBVU2lJa1d3RTVQRnZxbFNBNklVT0RmRjBZbUM0Y2UwOUs2N2c3Y19sRVkyMWhqcllMeFVGcGtaUmlVY2ktQkhwX21ZaTl1cjU0eXNiWg?oc=5",
+    "date": "2026-12-18T07:14:51+00:00"
+   },
+   {
+    "title": "東証大引け 日経平均は続伸 6万円回復、2週ぶり高値 AI関連がけん引 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tUllXWFltQXhCUkwwdkdtQ2lEV1BtMGFOOXJ6cGRJS0NrRFBnQjB3MHlteEpfNUN6S1RQYVFVNmRmOElOQmNUQWRnWFpJNE5ERVlaMUozREw2Y05mSFpjdG9USkNSX0F1cE91WQ?oc=5",
+    "date": "2026-12-18T07:05:08+00:00"
+   },
+   {
+    "title": "コンサル大手、サイバー防衛AIを国内企業に PwCは専門資格者1000人に - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84RXVHdEV6TUZfTk80ajBsQkdCcVJqOC1VcTNnZS1uNzN5c2tuY0lkVjFxMW9JNXR0Yy1hc20wR0J0T1VkOXFBa2lxQmY3MDdNek16TDJNMWN0UFZNY25aSkMyUEV4YkRva1ltNA?oc=5",
+    "date": "2026-12-18T06:45:00+00:00"
+   },
+   {
+    "title": "関芳弘文科相、旧統一教会主催会合に出席 自民党調査への回答を訂正 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtbzBoZUQxVFdsOGNwVjZGNjlJaTFfa25nWGpNM09oTVBPNE1Pdlo4MFBlWG9COTRVNl9RNlN4bnRFYXBQYzVWd3Riby1iMjFxZHdteVUwSHctRWt3b2FKajBTYnM5T0tQME9INg?oc=5",
+    "date": "2026-12-18T06:16:35+00:00"
+   },
+   {
+    "title": "三菱UFJなど銀行株が小動き 日銀利上げ決定も「先々の景気減速意識」 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xUnBLdkpqV1hTRmZaQzE5aXBVLUF3V2wxVnVRaHBwRTN5NmJjLTlHejJZOWt1c1ZYMUJyaFg1YklCT1RHZHlDVkNvemh3R3QtWGV5d3Jua3NGMXUxUnMxWEswTkd2eGhIR3RKdg?oc=5",
+    "date": "2026-12-18T06:12:53+00:00"
+   }
+  ]
  }
 }
